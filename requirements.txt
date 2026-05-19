@@ -1,0 +1,23 @@
+# Bungee Jump Photo Extractor — Runtime Dependencies
+# Install: pip install -r requirements.txt
+
+# Video download
+yt-dlp>=2024.1.0
+
+# Computer vision & frame processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Face detection & emotion recognition (includes RetinaFace, MTCNN, FER+)
+deepface>=0.0.90
+tf-keras>=2.16.0        # required by DeepFace on TF 2.16+
+
+# Pose & face landmark detection (BlazePose, Face Mesh)
+mediapipe>=0.10.0
+
+# PDF album generation
+reportlab>=4.0.0
+Pillow>=10.0.0
+
+# Video download dependency
+requests>=2.28.0

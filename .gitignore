@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Downloaded models (large files — download via scripts/download_models.py)
+models/*.task
+models/*.h5
+models/*.onnx
+models/*.pkl
+models/*.pt
+models/*.pth
+
+# Output files (user-generated)
+output/
+!output/.gitkeep
+
+# Downloaded videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# DeepFace model cache
+~/.deepface/
+
+# OS
+.DS_Store
+Thumbs.db
