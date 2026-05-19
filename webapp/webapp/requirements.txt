@@ -1,0 +1,29 @@
+# Bungee Jump Photo Extractor — Runtime Dependencies
+# Install: pip install -r requirements.txt
+#
+# NOTE: TensorFlow is NOT listed here because Python 3.14 is not yet supported.
+# DeepFace is installed with --no-deps to avoid the conflict.
+# See INSTALL.md for step-by-step installation instructions.
+
+# Video download
+yt-dlp>=2024.1.0
+
+# Computer vision (face, eye, body, smile, sharpness detection)
+opencv-python>=4.8.0
+
+# Pose & face landmark detection
+mediapipe>=0.10.0
+
+# PDF album generation
+reportlab>=4.0.0
+Pillow>=10.0.0
+
+# Core
+numpy>=1.24.0
+requests>=2.28.0
+
+# Web API (backend)
+fastapi>=0.110.0
+uvicorn>=0.27.0
+python-multipart>=0.0.9
+aiofiles>=23.2.0
